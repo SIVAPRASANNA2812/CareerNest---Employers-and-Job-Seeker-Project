@@ -8,7 +8,7 @@ An enterprise full-stack Job Portal platform connecting employers and job seeker
 
 | Service | Access URL | Status |
 | :--- | :--- | :--- |
-| **Live Backend API** | `https://careernest-employers-jobseeker-project.onrender.com` | 🟢 Live (Render Cloud) |
+| **Live Backend API** | `[https://careernest-employers-jobseeker-project.onrender.com](https://careernest-employers-and-job-seeker.onrender.com)` | 🟢 Live (Render Cloud) |
 | **Interactive Swagger UI** | `https://careernest-employers-jobseeker-project.onrender.com/swagger-ui/index.html` | 📘 Active (OpenAPI 3.0) |
 | **OpenAPI 3 JSON Spec** | `https://careernest-employers-jobseeker-project.onrender.com/v3/api-docs` | 📄 Raw JSON Specification |
 | **Cloud Health Probe** | `https://careernest-employers-jobseeker-project.onrender.com/actuator/health` | 🟢 UP (MongoDB Atlas Connected) |
