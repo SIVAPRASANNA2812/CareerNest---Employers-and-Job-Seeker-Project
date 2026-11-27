@@ -42,7 +42,7 @@ public class SecurityConfig {
                 .cors(Customizer.withDefaults()) // Enables CORS bean below
                 .authorizeHttpRequests(auth -> auth
                         // 1. Public Authentication (includes /refresh) & Swagger
-                        .requestMatchers("/api/auth/**", "/swagger-ui/**", "/v3/api-docs/**").permitAll()
+                        .requestMatchers("/", "/api/auth/**", "/swagger-ui/**", "/swagger-ui.html", "/v3/api-docs/**", "/actuator/**").permitAll()
 
                         // 2. Public Job Search & Browsing
                         .requestMatchers(HttpMethod.GET, "/api/jobs/**").permitAll()

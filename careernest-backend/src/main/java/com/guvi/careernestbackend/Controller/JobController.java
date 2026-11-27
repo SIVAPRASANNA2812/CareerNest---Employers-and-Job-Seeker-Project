@@ -99,4 +99,14 @@ public class JobController {
         Page<Job> jobs = this.jobService.getJobsByLocation(location, page, size, sortBy, sortDir);
         return ResponseEntity.ok(jobs);
     }
+
+    @GetMapping("/")
+    public ResponseEntity<Map<String, String>> root() {
+        return ResponseEntity.ok(Map.of(
+                "status", "UP",
+                "service", "CareerNest Backend API",
+                "swaggerDocs", "/swagger-ui/index.html",
+                "jobsApi", "/api/jobs"
+        ));
+    }
 }
